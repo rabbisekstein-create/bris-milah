@@ -849,3 +849,7 @@ p{ margin:0 0 1.15em; }
 
 /* Hidden spam-trap field: off screen, never seen by people */
 .hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+
+/* Intro video */
+.intro-video{max-width:760px;margin:1rem auto 0;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.15);background:#000}
+.intro-video video{display:block;width:100%;height:auto;aspect-ratio:16/9}
