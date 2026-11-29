@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posez une question privée à un mohel</title>
+<meta name="description" content="Posez au rabbin Shlome Ekstein, mohel, une question privée sur votre brit. Aucune question n’est trop petite ni trop gênante.">
+<meta name="theme-color" content="#16233d">
+<link rel="canonical" href="https://bris-milah.com/fr/question/">
+<link rel="alternate" hreflang="en" href="https://bris-milah.com/adult-bris/ask/">
+<link rel="alternate" hreflang="fr" href="https://bris-milah.com/fr/question/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Rabbi Shlome Ekstein, Certified Mohel">
+<meta property="og:title" content="Posez une question privée à un mohel">
+<meta property="og:description" content="Posez au rabbin Shlome Ekstein, mohel, une question privée sur votre brit. Aucune question n’est trop petite ni trop gênante.">
+<meta property="og:image" content="https://bris-milah.com/assets/og-image.jpg">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+
+<!-- Marks that JS is available. Without it, nothing is ever hidden. -->
+<script>document.documentElement.className += " js";</script>
+<script data-goatcounter="https://brismilah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+.ask-form .choice{display:flex;gap:12px;align-items:flex-start;margin:10px 0;font-size:.98rem;color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400;cursor:pointer}
+.ask-form .choice input{width:auto;margin-top:7px;flex:none}
+.ask-form fieldset{border:0;padding:0;margin:0 0 18px}
+.ask-form legend{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);margin-bottom:6px;padding:0}
+.hint{font-size:.88rem;color:var(--ink-soft);margin:8px 0 0}
+.promise{background:var(--cream-2);border-left:3px solid var(--gold);padding:14px 18px;margin:22px 0;font-size:.95rem}
+.promise p{margin:0 0 8px}.promise p:last-child{margin:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:1.9rem;letter-spacing:.12em;color:var(--ink);background:var(--cream-2);display:inline-block;padding:10px 20px;border-radius:var(--radius);margin:4px 0 12px}
+.box-gap{margin-top:36px}
+.small-note{font-size:.88rem;color:var(--ink-soft);font-style:italic;margin-top:32px}
+.thread .msg{border-radius:var(--radius);padding:14px 18px;margin:14px 0}
+.thread .you{background:var(--white);border:1px solid var(--line);margin-right:8%}
+.thread .rabbi{background:var(--cream-2);border-left:3px solid var(--gold);margin-left:8%}
+.thread .who{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);margin-bottom:4px}
+.thread .text{white-space:pre-wrap;color:var(--ink)}
+.waiting{font-style:italic;color:var(--ink-soft)}
+</style>
+</head>
+<body class="page-other-services group-services">
+
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/fr/">
+      <span class="brand-mark" aria-hidden="true">ב״ה</span>
+      <span class="brand-text">
+        <strong>Rabbin Shlome Ekstein</strong>
+        <em>Mohel certifié</em>
+      </span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Principal">
+      <a class="nav-link" href="/fr/">Adultes</a>
+      <a class="nav-link" href="/fr/question/">Question privée</a>
+      <a class="nav-link" href="/adult-bris/ask/" hreflang="en" lang="en">English</a>
+      <a class="nav-cta" href="https://wa.me/13478316196" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/fr/">Brit mila pour adultes</a> <span>/</span> Question privée</nav>
+      <p class="eyebrow">Privé et anonyme</p>
+      <h1>Posez une question privée</h1>
+      <p class="lede">Aucune question n&rsquo;est trop petite ni trop gênante.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <form class="contact-form ask-form" id="askForm" novalidate>
+        <p>Écrivez votre question avec vos propres mots, en français ou en anglais. Vous n&rsquo;avez pas besoin de donner votre nom.</p>
+
+        <div class="field">
+          <label for="question">Votre question</label>
+          <textarea id="question" name="question" rows="6" required placeholder="Écrivez ce que vous avez en tête. Il n’y a pas de mauvaise façon de demander."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="context">Quelque chose qui m&rsquo;aide à comprendre votre situation <span class="opt">(facultatif)</span></label>
+          <textarea id="context" name="context" rows="3" placeholder="Par exemple : votre âge approximatif, ou si vous avez eu un brit bébé ou une circoncision à l’hôpital."></textarea>
+        </div>
+
+        <fieldset>
+          <legend>Comment souhaitez-vous recevoir ma réponse ?</legend>
+          <label class="choice"><input type="radio" name="reply_method" value="whatsapp" checked> <span>En privé, par WhatsApp</span></label>
+          <label class="choice"><input type="radio" name="reply_method" value="email"> <span>En privé, par e-mail</span></label>
+          <label class="choice"><input type="radio" name="reply_method" value="no reply"> <span>Je n&rsquo;ai pas besoin de réponse</span></label>
+        </fieldset>
+
+        <div class="field" id="contactWrap" hidden>
+          <label for="contact" id="contactLabel">Votre numéro WhatsApp ou votre e-mail</label>
+          <input id="contact" name="contact" type="text">
+          <p class="hint" id="emailHint" hidden>Si vous préférez ne pas utiliser votre adresse habituelle, vous pouvez créer une nouvelle adresse qui ne contient pas votre nom.</p>
+        </div>
+
+        <label class="choice"><input type="checkbox" id="mayPublish" name="may_publish" value="yes"> <span>Vous pouvez partager ma question sur le site sous forme de réponse courte et anonyme, sans aucun détail permettant de m&rsquo;identifier. <span class="opt">(facultatif)</span></span></label>
+
+        <div class="hp" aria-hidden="true"><label>Laissez ce champ vide <input type="text" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="promise">
+          <p>Votre question est privée, et je lis chacune personnellement. Elle ne sera jamais partagée ni publiée avec votre nom, vos coordonnées ou quoi que ce soit qui puisse vous identifier. Si votre question peut aider d&rsquo;autres hommes, je pourrai y répondre sur le site de façon courte et anonyme, mais seulement si vous avez coché la case ci-dessus et après avoir retiré tout ce qui pourrait vous identifier.</p>
+          <p>Merci de ne pas envoyer de photos, ni ici, ni par WhatsApp, ni par e-mail. Si j&rsquo;ai besoin de voir quelque chose, nous organiserons une rencontre en personne, privée et respectueuse.</p>
+          <p>Ce formulaire n&rsquo;est pas destiné aux urgences médicales. Pour toute question médicale, consultez votre médecin.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="askBtn">Envoyer ma question en privé</button>
+        <p class="form-note" id="askNote" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-form" id="thanks" hidden>
+        <h2 class="form-title">Merci. Votre question m&rsquo;est bien parvenue.</h2>
+        <p>Il faut du courage pour poser une question, et je suis heureux que vous l&rsquo;ayez fait.</p>
+        <p id="thanksContact" hidden>Je vous répondrai en privé, généralement d&rsquo;ici quelques jours.</p>
+        <p>Si vous préférez parler maintenant, vous pouvez m&rsquo;écrire sur WhatsApp au <a href="https://wa.me/13478316196" target="_blank" rel="noopener">+1 347-831-6196</a>.</p>
+        <p><em>Rabbin Shlome Ekstein</em></p>
+      </div>
+
+      <p class="small-note">J&rsquo;exerce comme mohel dans un cadre religieux. Pour toute question médicale, consultez votre propre médecin.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-cols">
+    <div class="footer-col">
+      <p class="footer-brand">Rabbin Shlome Ekstein</p>
+      <p class="footer-sub">Mohel certifié</p>
+      <p class="footer-blurb">
+        Brit mila pour bébés et adultes. Basé à Monroe, New York, avec des déplacements aux
+        États-Unis et à l&rsquo;international.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <ul class="footer-links">
+        <li><a href="tel:+18454678595">+1 845-467-8595 (en anglais)</a></li>
+        <li><a href="https://wa.me/13478316196" target="_blank" rel="noopener">WhatsApp +1 347-831-6196</a></li>
+        <li><a href="mailto:rabbisekstein@bris-milah.com">rabbisekstein@bris-milah.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>En français</h3>
+      <ul class="footer-links">
+        <li><a href="/fr/">Brit mila pour adultes</a></li>
+        <li><a href="/fr/question/">Question privée</a></li>
+        <li><a href="/fr/abraham-et-lenfer/">Abraham et l&rsquo;alliance</a></li>
+        <li><a href="/fr/yom-kippour/">Yom Kippour</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>English</h3>
+      <ul class="footer-links">
+        <li><a href="/" lang="en">Home</a></li>
+        <li><a href="/infant-bris/" lang="en">Infant Bris Milah</a></li>
+        <li><a href="/adult-bris/" lang="en">Adult Brit Milah</a></li>
+        <li><a href="/faq/" lang="en">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© <span id="year"></span> Rabbin Shlome Ekstein. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+18454678595">
+    <svg viewbox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"></path></svg>
+    Appeler
+  </a>
+  <a href="https://wa.me/13478316196" target="_blank" rel="noopener">
+    <svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.2a.5.5 0 0 0 0-.5c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5.3 5.3 0 0 0 3.2.5 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2z"></path></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>
+(function () {
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbxZ3-mL67KkS5928ykDOAW5Jhqx3OHyCXbh4pZlcpamOWOEln2-RlH-qhju93xxMw1l/exec";
+  var form = document.getElementById("askForm");
+  var wrap = document.getElementById("contactWrap");
+  var label = document.getElementById("contactLabel");
+  var input = document.getElementById("contact");
+  var emailHint = document.getElementById("emailHint");
+  var note = document.getElementById("askNote");
+  var btn = document.getElementById("askBtn");
+
+  function method() { return form.querySelector('input[name="reply_method"]:checked').value; }
+  function updateContact() {
+    var m = method();
+    if (m === "whatsapp" || m === "email") {
+      wrap.hidden = false; input.required = true;
+      label.textContent = m === "whatsapp" ? "Votre numéro WhatsApp" : "Votre adresse e-mail";
+      input.type = m === "email" ? "email" : "tel";
+      emailHint.hidden = m !== "email";
+    } else {
+      wrap.hidden = true; input.required = false; input.value = "";
+    }
+  }
+  form.querySelectorAll('input[name="reply_method"]').forEach(function (r) { r.addEventListener("change", updateContact); });
+  updateContact();
+
+  function fail(text) {
+    note.className = "form-note err";
+    note.innerHTML = text || 'Désolé, votre question n’a pas été envoyée. Réessayez, ou écrivez-moi sur WhatsApp au <a href="https://wa.me/13478316196" target="_blank" rel="noopener">+1 347-831-6196</a>.';
+    btn.disabled = false; btn.textContent = "Envoyer ma question en privé";
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var q = document.getElementById("question").value.trim();
+    if (!q) { fail("Écrivez d’abord votre question."); return; }
+    if (input.required && !input.value.trim()) { fail("Indiquez où je dois vous envoyer ma réponse, ou choisissez une autre option."); return; }
+    var m = method();
+    var data = {
+      action: "ask",
+      question: q,
+      context: document.getElementById("context").value.trim(),
+      reply_method: m,
+      contact: input.value.trim(),
+      may_publish: document.getElementById("mayPublish").checked,
+      botcheck: document.getElementById("botcheck").value,
+      lang: "fr"
+    };
+    btn.disabled = true; btn.textContent = "Envoi...";
+    note.className = "form-note"; note.textContent = "";
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res || !res.ok) throw new Error("fail");
+        form.hidden = true;
+        var t = document.getElementById("thanks");
+        t.hidden = false;
+        if (m !== "no reply") document.getElementById("thanksContact").hidden = false;
+        t.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+      .catch(function () { fail(); });
+  });
+})();
+</script>
+<script src="/script.js"></script>
+</body>
+</html>
