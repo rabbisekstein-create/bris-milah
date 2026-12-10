@@ -853,3 +853,12 @@ p{ margin:0 0 1.15em; }
 /* Intro video */
 .intro-video{max-width:760px;margin:1rem auto 0;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.15);background:#000}
 .intro-video video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+
+/* Comparison table (bris vs. circumcision) */
+.compare-wrap{ overflow-x:auto; margin:1.5rem 0 0; }
+.compare{ width:100%; border-collapse:collapse; font-size:.97rem; background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+.compare th, .compare td{ padding:.8rem 1rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+.compare thead th{ background:var(--ink); color:#fff; font-weight:600; }
+.compare tbody th{ font-weight:600; color:var(--ink); width:32%; }
+.compare tbody tr:last-child th, .compare tbody tr:last-child td{ border-bottom:0; font-weight:600; }
+.compare td:last-child{ color:var(--ink); }
