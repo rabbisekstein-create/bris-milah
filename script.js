@@ -399,6 +399,10 @@ function trapFilled(scope) {
       value("message") || "-"
     ];
 
+    // "How did you hear about me?" travels with the message, so it reaches both the email and the Sheet.
+    var heard = value("heard");
+    var fullMessage = [value("message"), heard && "How they heard: " + heard].filter(Boolean).join("\n\n");
+
     var btn = form.querySelector('button[type="submit"]');
     var showSent = function () {
       form.reset();
@@ -411,7 +415,7 @@ function trapFilled(scope) {
       : "No";
     var sheetFields = {
       name: name, phone: phone, regarding: value("type"), email: value("email"),
-      location: value("location"), date: value("date"), message: value("message"),
+      location: value("location"), date: value("date"), message: fullMessage,
       sms_consent: smsConsent
     };
 
@@ -440,7 +444,7 @@ function trapFilled(scope) {
       regarding: value("type"),
       location: value("location") || "-",
       date: value("date") || "-",
-      message: value("message") || "-",
+      message: fullMessage || "-",
       sms_consent: smsConsent,
       page: window.location.pathname
     };

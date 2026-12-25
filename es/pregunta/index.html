@@ -113,6 +113,11 @@
           <p class="hint" id="emailHint" hidden>Si prefiere no usar su correo habitual, puede usar una dirección nueva que no incluya su nombre.</p>
         </div>
 
+        <div class="field">
+          <label for="heard">¿Cómo supo de mí? <span class="opt">(opcional)</span></label>
+          <select id="heard" name="heard"><option value="">Elija…</option><option value="Google search">Búsqueda en Google</option><option value="An ad on Google">Un anuncio en Google</option><option value="A rabbi">Un rabino</option><option value="Friend or family">Un amigo o familiar</option><option value="A sign, card or magnet">Un cartel, tarjeta o imán</option><option value="YouTube or social media">YouTube o redes sociales</option><option value="Other">Otro</option></select>
+        </div>
+
         <label class="choice"><input type="checkbox" id="mayPublish" name="may_publish" value="yes"> <span>Puede compartir mi pregunta en el sitio como una respuesta breve y anónima, sin ningún dato que me identifique. <span class="opt">(opcional)</span></span></label>
 
         <div class="hp" aria-hidden="true"><label>Deje esto vacío <input type="text" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
@@ -245,7 +250,7 @@
     var data = {
       action: "ask",
       question: q,
-      context: document.getElementById("context").value.trim(),
+      context: [document.getElementById("context").value.trim(), document.getElementById("heard").value && "How they heard: " + document.getElementById("heard").value].filter(Boolean).join("\n\n"),
       reply_method: m,
       contact: input.value.trim(),
       may_publish: document.getElementById("mayPublish").checked,

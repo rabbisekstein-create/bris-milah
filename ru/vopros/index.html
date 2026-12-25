@@ -112,6 +112,11 @@
           <p class="hint" id="emailHint" hidden>Если не хотите использовать свою обычную почту, можно завести новый адрес, в котором нет вашего имени.</p>
         </div>
 
+        <div class="field">
+          <label for="heard">Как вы обо мне узнали? <span class="opt">(необязательно)</span></label>
+          <select id="heard" name="heard"><option value="">Выберите…</option><option value="Google search">Поиск в Google</option><option value="An ad on Google">Реклама в Google</option><option value="A rabbi">От раввина</option><option value="Friend or family">От друзей или родных</option><option value="A sign, card or magnet">Плакат, карточка или магнит</option><option value="YouTube or social media">YouTube или соцсети</option><option value="Other">Другое</option></select>
+        </div>
+
         <label class="choice"><input type="checkbox" id="mayPublish" name="may_publish" value="yes"> <span>Можно опубликовать мой вопрос на сайте в виде короткого анонимного ответа, убрав всё, что может меня выдать. <span class="opt">(необязательно)</span></span></label>
 
         <div class="hp" aria-hidden="true"><label>Оставьте это поле пустым <input type="text" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
@@ -237,7 +242,7 @@
     var data = {
       action: "ask",
       question: q,
-      context: document.getElementById("context").value.trim(),
+      context: [document.getElementById("context").value.trim(), document.getElementById("heard").value && "How they heard: " + document.getElementById("heard").value].filter(Boolean).join("\n\n"),
       reply_method: m,
       contact: input.value.trim(),
       may_publish: document.getElementById("mayPublish").checked,
