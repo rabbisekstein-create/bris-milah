@@ -44,7 +44,7 @@ Your details are already filled in everywhere:
 ## Still to do
 
 ### 1. A share image (optional)
-Add `assets/og-image.jpg` at 1200×630px — the picture that appears when someone shares
+Add `assets/og-portrait.jpg` at 1200×630px — the picture that appears when someone shares
 your link on WhatsApp. Your portrait is square, so it would be cropped oddly; a wider
 image with your name on it works better. Without one, shared links show no picture,
 which is not a problem, just plainer.
